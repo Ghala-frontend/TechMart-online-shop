@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products - TechMart</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation Header -->
+    <header class="main-header">
+      <div class="container">
+        <div class="logo-section">
+          <img src="images/logo.png" alt="TechMart Logo" class="logo" />
+          <h1>TechMart</h1>
+        </div>
+        <nav class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="categories.html">Categories</a>
+          <a href="products.html" class="active">Products</a>
+          <a href="cart.html"
+            >Cart <span id="cart-count" class="cart-badge">0</span></a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h2>Our Products</h2>
+        <p id="category-subtitle">Explore our complete product catalog</p>
+      </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+      <div class="container">
+        <label for="category-filter">Filter by Category:</label>
+        <select id="category-filter" class="category-select">
+          <option value="all">All Categories</option>
+          <option value="personal-computers">Personal Computers</option>
+          <option value="smart-phones">Smart Phones</option>
+          <option value="hardware-accessories">Hardware Accessories</option>
+          <option value="application-software">Application Software</option>
+          <option value="system-software">System Software</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+      <div class="container">
+        <div id="products-grid" class="products-grid">
+          <!-- Products will be dynamically loaded here by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+      <div class="container">
+        <p>&copy; 2025 TechMart. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

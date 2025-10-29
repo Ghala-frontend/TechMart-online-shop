@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Categories - TechMart</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation Header -->
+    <header class="main-header">
+      <div class="container">
+        <div class="logo-section">
+          <img src="images/logo.png" alt="TechMart Logo" class="logo" />
+          <h1>TechMart</h1>
+        </div>
+        <nav class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="categories.html" class="active">Categories</a>
+          <a href="products.html">Products</a>
+          <a href="cart.html"
+            >Cart <span id="cart-count" class="cart-badge">0</span></a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-header">
+      <div class="container">
+        <h2>Product Categories</h2>
+        <p>Browse our wide selection of technology products</p>
+      </div>
+    </section>
+
+    <!-- Categories Grid -->
+    <section class="categories-section">
+      <div class="container">
+        <div class="categories-grid">
+          <!-- Category 1: Personal Computers -->
+          <div class="category-card">
+            <img
+              src="images/category-pc.jpg"
+              alt="Personal Computers"
+              class="category-image"
+            />
+            <h3>Personal Computers</h3>
+            <p>
+              High-performance desktops and laptops for work, gaming, and
+              entertainment. Find the perfect computer for your needs.
+            </p>
+            <a
+              href="products.html?category=personal-computers"
+              class="btn btn-primary"
+              >View Products</a
+            >
+          </div>
+
+          <!-- Category 2: Smart Phones -->
+          <div class="category-card">
+            <img
+              src="images/category-phones.jpg"
+              alt="Smart Phones"
+              class="category-image"
+            />
+            <h3>Smart Phones</h3>
+            <p>
+              Latest smartphones with cutting-edge features, powerful cameras,
+              and lightning-fast processors from top brands.
+            </p>
+            <a
+              href="products.html?category=smart-phones"
+              class="btn btn-primary"
+              >View Products</a
+            >
+          </div>
+
+          <!-- Category 3: Hardware Accessories -->
+          <div class="category-card">
+            <img
+              src="images/category-hardware.jpg"
+              alt="Hardware Accessories"
+              class="category-image"
+            />
+            <h3>Hardware Accessories</h3>
+            <p>
+              Essential peripherals including keyboards, mice, monitors,
+              headsets, and more to enhance your setup.
+            </p>
+            <a
+              href="products.html?category=hardware-accessories"
+              class="btn btn-primary"
+              >View Products</a
+            >
+          </div>
+
+          <!-- Category 4: Application Software -->
+          <div class="category-card">
+            <img
+              src="images/placeholder.png"
+              alt="Application Software"
+              class="category-image"
+            />
+            <h3>Application Software</h3>
+            <p>
+              Professional software solutions for productivity, creativity, and
+              business including office suites and design tools.
+            </p>
+            <a
+              href="products.html?category=application-software"
+              class="btn btn-primary"
+              >View Products</a
+            >
+          </div>
+
+          <!-- Category 5: System Software -->
+          <div class="category-card">
+            <img
+              src="images/category-system.jpg"
+              alt="System Software"
+              class="category-image"
+            />
+            <h3>System Software</h3>
+            <p>
+              Operating systems, security software, and utilities to keep your
+              devices running smoothly and securely.
+            </p>
+            <a
+              href="products.html?category=system-software"
+              class="btn btn-primary"
+              >View Products</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+      <div class="container">
+        <p>&copy; 2025 TechMart. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
